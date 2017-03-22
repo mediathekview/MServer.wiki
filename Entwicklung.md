@@ -20,7 +20,6 @@ Siehe MediathekView Wiki: [Entwicklung: git-flow](https://github.com/mediathekvi
 cd MediathekView
 ./gradlew run
 ```
-
 # Entwicklung mit Netbeans
 * Verzeichnisse `MServer` und `MSearch` mit Netbeans öffnen
 
@@ -28,3 +27,10 @@ cd MediathekView
 * Falls noch nicht vorhanden: [Plugin buildship](https://projects.eclipse.org/projects/tools.buildship) installieren
 * Projekt `MServer` als Gradle-Projekt importieren. `MSearch` wird automatisch mit importiert.
 
+# Erstellung und Ausführung von Tests
+* es wird nicht die Standardstruktur für Tests (`src\test`) verwendet: Hintergründe siehe [Issue 108](https://github.com/mediathekview/MServer/issues/108)
+* stattdessen gibt es folgende eigenständige Testverzeichnisse inklusive der gleichnamigen Gradle-Tasks:
+    * `developTest`: UnitTests ohne Zugriffe auf Mediatheken (Verwendung von Mocks)
+    * `integrationTest`: IntegrationTests inklusive Zugriffe auf die Mediatheken
+    * `performanceTest`: PerformanceTests
+* im Travis-CI-Build werden `developTest `und `integrationTest `ausgeführt. 
