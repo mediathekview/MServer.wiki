@@ -7,7 +7,7 @@
 mkdir mediathekview
 cd mediathekview
 git clone https://github.com/mediathekview/MServer.git
-git clone https://github.com/mediathekview/MSearch.git
+git clone https://github.com/mediathekview/MLib.git
 cd MServer
 ```
 
@@ -17,7 +17,7 @@ Siehe MediathekView Wiki: [Entwicklung: git-flow](https://github.com/mediathekvi
 
 # Bauen und starten an der Kommandozeile
 ```bash
-cd MediathekView
+cd MServer
 ./gradlew run
 ```
 # Entwicklung mit Netbeans
